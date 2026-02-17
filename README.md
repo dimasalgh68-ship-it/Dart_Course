@@ -1,7 +1,5 @@
 # Dart Full Course
 
-![Dart Logo](assets/dart.png)
-
 ![Tutorial](assets/tutorial.png)
 
 Kursus lengkap Dart dari dasar hingga advanced dengan 27 materi pembelajaran.
